@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASL Detection Result</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        p {
+            text-align: center;
+            font-size: 18px;
+            color: #555;
+        }
+        .result-section {
+            text-align: center;
+            margin-top: 30px;
+        }
+        .result-section img {
+            max-width: 400px;
+            margin-top: 20px;
+        }
+        .predicted-label {
+            font-size: 24px;
+            font-weight: bold;
+            color: #007BFF;
+        }
+        .accuracy {
+            font-size: 20px;
+            font-weight: bold;
+            color: #28a745;
+            margin-top: 20px;
+        }
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 18px;
+            color: #007BFF;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>CNN Hand Gesture Project</h1>
+    <p>This project uses CNN to predict hand gestures from uploaded images. The output below shows the predicted gesture based on the image you provided.</p>
+
+    <div class="result-section">
+        <p class="predicted-label">Predicted Label: {{ label }}</p>
+        <img src="{{ url_for('static', filename='uploads/' + filename) }}" alt="Uploaded Image">
+        
+        <!-- Display the accuracy result -->
+        <p class="accuracy">Model Accuracy: {{ accuracy * 100 }}%</p>
+
+        <a href="/">Upload Another Image</a>
+    </div>
+</body>
+</html>

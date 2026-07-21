@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASL Detection - CNN Hand Gesture Project</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        p {
+            text-align: center;
+            font-size: 18px;
+            color: #555;
+        }
+        .upload-section {
+            text-align: center;
+            margin-top: 30px;
+        }
+        input[type="file"] {
+            margin: 10px;
+        }
+        input[type="submit"] {
+            padding: 10px 20px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        input[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>CNN Hand Gesture Project</h1>
+    <p>This project is a deep learning-based model that detects American Sign Language (ASL) alphabets or numbers using Convolutional Neural Networks (CNNs). The system uses image inputs to predict the corresponding hand gestures.</p>
+    <p>Our project aims to assist people with disabilities in communicating effectively through technology.</p>
+    
+    <h2>Group Members:</h2>
+    <p>Zainab Fatima (CS-22051)</p>
+    <p>Samana Zehra (CS-22052)</p>
+    <p>Anum Azam (CS-22053)</p>
+    <p>Jaweria Anwer (CS-22057)</p>
+
+    <div class="upload-section">
+        <form action="/upload" method="post" enctype="multipart/form-data">
+            <label for="file">Choose an image:</label><br>
+            <input type="file" name="file" id="file" accept=".png, .jpg, .jpeg" required><br><br>
+            <input type="submit" value="Upload and Detect">
+        </form>
+    </div>
+</body>
+</html>
